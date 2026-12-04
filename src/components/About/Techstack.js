@@ -1,8 +1,16 @@
 import React from "react";
 import { Col, Row } from "react-bootstrap";
 import { DiJava, DiGit, DiMysql, DiPython } from "react-icons/di";
-import { SiSpringboot, SiPostgresql, SiSpringsecurity, SiDocker, SiJavascript } from "react-icons/si";
-import { CgCPlusPlus } from "react-icons/cg";
+import {
+  SiSpringboot,
+  SiPostgresql,
+  SiSpringsecurity,
+  SiDocker,
+  SiJavascript,
+  SiApachekafka,
+  SiRabbitmq,
+  SiRedis,
+} from "react-icons/si";
 
 function Techstack() {
   return (
@@ -24,7 +32,7 @@ function Techstack() {
         <SiPostgresql />
       </Col>
 
-      <Col xs={4} md={2} className="tech-icons" data-tooltip="Spring Security — authentication, OAuth2, Keycloak integration">
+      <Col xs={4} md={2} className="tech-icons" data-tooltip="Spring Security — OAuth2, JWT, RBAC, and Keycloak">
         <SiSpringsecurity />
       </Col>
 
@@ -36,16 +44,24 @@ function Techstack() {
         <DiGit />
       </Col>
 
-      <Col xs={4} md={2} className="tech-icons" data-tooltip="JavaScript — frontend logic, React, and Node.js">
+      <Col xs={4} md={2} className="tech-icons" data-tooltip="JavaScript — application development">
         <SiJavascript />
       </Col>
 
-      <Col xs={4} md={2} className="tech-icons" data-tooltip="Python — scripting, Django, and automation tools">
+      <Col xs={4} md={2} className="tech-icons" data-tooltip="Python — programming and scripting">
         <DiPython />
       </Col>
 
-      <Col xs={4} md={2} className="tech-icons" data-tooltip="C++ — data structures, algorithms, and system design">
-        <CgCPlusPlus />
+      <Col xs={4} md={2} className="tech-icons" data-tooltip="Apache Kafka — event-driven microservices and message processing">
+        <SiApachekafka />
+      </Col>
+
+      <Col xs={4} md={2} className="tech-icons" data-tooltip="RabbitMQ — asynchronous messaging and workflow processing">
+        <SiRabbitmq />
+      </Col>
+
+      <Col xs={4} md={2} className="tech-icons" data-tooltip="Redis — caching and distributed application support">
+        <SiRedis />
       </Col>
 
     </Row>

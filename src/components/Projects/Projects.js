@@ -3,8 +3,6 @@ import { Container, Row, Col } from "react-bootstrap";
 import ProjectCard from "./ProjectCards";
 import Particle from "../Particle";
 
-import leaf from "../../Assets/Projects/leaf.png";
-import emotion from "../../Assets/Projects/emotion.png";
 import editor from "../../Assets/Projects/codeEditor.png";
 import chatify from "../../Assets/Projects/chatify.png";
 import bitsOfCode from "../../Assets/Projects/blog.png";
@@ -15,11 +13,11 @@ function Projects() {
       <Particle />
       <Container>
         <h1 className="project-heading">
-          My Recent <strong className="purple">Projects</strong>
+          Experience &amp; <strong className="purple">Projects</strong>
         </h1>
         <p className="project-intro">
-          A curated selection of production systems and practical backend work
-          that reflects my current resume, engineering depth, and focus on building impactful software.
+          Selected production work and a backend project, aligned with my
+          current resume.
         </p>
 
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
@@ -27,18 +25,18 @@ function Projects() {
             <ProjectCard
               imgPath={bitsOfCode}
               isBlog={false}
-              title="Multi-Tenant HRMS Platform — Production"
-              description="A production-grade HRMS system built around multi-tenant architecture, role-based access control, and workflow automation. Focused on secure onboarding, employee lifecycle operations, and scalable backend services for enterprise clients."
+              title="Vegazva Engineering — Project Lead & Senior Backend Developer"
+              description="Lead four backend developers on an enterprise B2B commerce platform handling 20,000+ daily API requests. Architected a multi-tenant HRMS platform from scratch, built real-time MQTT sensor pipelines, extended Keycloak authorization with custom RBAC, and delivered OpenSearch discovery across 10,000+ records with sub-second latency."
               ghLink={null}
             />
           </Col>
 
           <Col md={6} className="project-card">
             <ProjectCard
-              imgPath={bitsOfCode}
+              imgPath={chatify}
               isBlog={false}
-              title="Aftermarket Multi-Tenant SaaS Platform — Production"
-              description="Enterprise aftermarket eCommerce platform handling order lifecycle, shipping integrations, refunds, carrier automation, and search at scale. Built with Java, Spring Boot, MySQL, Keycloak, RabbitMQ, and OpenSearch to support high-volume merchant operations."
+              title="Innobit Systems — Member Technical Staff"
+              description="Built backend infrastructure for a multi-tenant SaaS commerce platform supporting 50+ merchants. Delivered order, returns, and refund APIs; integrated payment, tax, fraud, and shipping providers; and optimized production queries to reduce API response times from 20+ seconds to under 2 seconds."
               ghLink={null}
             />
           </Col>
@@ -47,39 +45,9 @@ function Projects() {
             <ProjectCard
               imgPath={editor}
               isBlog={false}
-              title="Event-Driven Workflow Platform"
-              description="Designed and implemented asynchronous, event-driven services for workflow orchestration and background processing. The system improves resilience, decouples business actions, and supports high-throughput operations under peak load."
+              title="Event-Driven E-Commerce Platform"
+              description="Built a Spring Boot microservices platform using Kafka, Redis, MySQL, and Docker with database-per-service architecture and the Transactional Outbox pattern. Implemented idempotent consumers, retries and dead-letter topics, concurrency-safe inventory reservation, cache-aside caching, API rate limiting, and failure-recovery simulations."
               ghLink="https://github.com/tyagi-krishna/Event-Based-E-Commerce"
-            />
-          </Col>
-
-          <Col md={6} className="project-card">
-            <ProjectCard
-              imgPath={chatify}
-              isBlog={false}
-              title="API Integration & Authentication Automation"
-              description="Worked on integrations across billing, shipping, and identity systems with a strong focus on reliability and clean service boundaries. Keycloak-based RBAC, secure API flows, and automation reduced manual effort and improved consistency."
-              ghLink={null}
-            />
-          </Col>
-
-          <Col md={6} className="project-card">
-            <ProjectCard
-              imgPath={leaf}
-              isBlog={false}
-              title="Blockchain Certificate Issuing & Verification"
-              description="A side project for issuing and validating tamper-proof certificates using Ethereum smart contracts, React, and IPFS. Useful for demonstrating decentralized trust and modern web3 application patterns."
-              ghLink="https://github.com/tyagi-krishna/Blockchain-Certificate-App"
-            />
-          </Col>
-
-          <Col md={6} className="project-card">
-            <ProjectCard
-              imgPath={emotion}
-              isBlog={false}
-              title="Stock Market Prediction Prototype"
-              description="A Django-based forecasting prototype that ingests market data and experiments with ML-driven trend analysis. Good for demonstrating data handling, model pipelines, and analytical dashboards."
-              ghLink="https://github.com/tyagi-krishna/Stock-Market-Prices-Prediction"
             />
           </Col>
         </Row>

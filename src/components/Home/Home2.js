@@ -18,33 +18,30 @@ function Home2() {
               LET ME <span className="purple"> INTRODUCE </span> MYSELF
             </h1>
             <p className="home-about-body">
-              I’m a Backend Engineer based in Gurgaon, with hands-on production experience building scalable Java and Spring Boot systems for SaaS, HRMS, and enterprise platforms that support real business workflows.
+              I’m a Project Lead and Senior Backend Developer based in Gurugram.
+              I lead a four-developer backend team for an enterprise B2B commerce
+              platform serving more than 20,000 API requests per day.
               <br />
               <br />
-              I work extensively with
+              My work spans
               <i>
-                <b className="purple"> Java, Spring Boot, MySQL, REST APIs, and distributed services </b>
+                <b className="purple"> Java, Spring Boot, multi-tenant SaaS, and distributed systems </b>
               </i>
-              and I enjoy turning complex requirements into reliable, maintainable backend systems.
+              from architecture and API contracts through code reviews and
+              production releases.
               <br />
               <br />
-              My work often focuses on
+              I’ve built
               <i>
-                <b className="purple"> multi-tenant architecture, API integrations, workflow automation, and performance optimization </b>
+                <b className="purple"> a multi-tenant HRMS platform, real-time MQTT pipelines, and event-driven services </b>
               </i>
-              for real-world business workflows.
+              and delivered OpenSearch discovery across 10,000+ records with
+              sub-second search latency. I also improved production API
+              response times from 20+ seconds to under 2 seconds.
               <br />
               <br />
-              I also enjoy modern tooling such as{" "}
-              <b className="purple">Keycloak</b>,{" "}
-              <i>
-                <b className="purple">RabbitMQ, OpenSearch, Liquibase, and Python</b>
-              </i>
-              {" "}while staying comfortable with modern frontend stacks like{" "}
-              <i>
-                <b className="purple">React.js and Next.js</b>
-              </i>
-              {" "}when needed.
+              My toolkit includes Java, Spring Boot, MySQL, PostgreSQL, Redis,
+              Kafka, RabbitMQ, MQTT, OpenSearch, Keycloak, Docker, and AWS.
             </p>
           </Col>
 

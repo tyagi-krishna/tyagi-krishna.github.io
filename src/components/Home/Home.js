@@ -25,7 +25,10 @@ function Home() {
               </h1>
 
               <p className="home-intro">
-                Backend Engineer based in Gurgaon, building scalable and reliable Java and Spring Boot systems for multi-tenant SaaS, HRMS, and enterprise platforms.
+                Project Lead and Senior Backend Developer in Gurugram, building
+                Java and Spring Boot platforms. I lead a four-person backend
+                team and design multi-tenant systems, distributed services, and
+                event-driven workflows.
               </p>
 
               <div className="home-typewriter">

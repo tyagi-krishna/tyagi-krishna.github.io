@@ -1,6 +1,5 @@
 import React from "react";
 import Card from "react-bootstrap/Card";
-import { ImPointRight } from "react-icons/im";
 
 function AboutCard() {
   return (
@@ -8,51 +7,38 @@ function AboutCard() {
       <Card.Body>
         <blockquote className="blockquote mb-0">
           <p style={{ textAlign: "justify" }}>
-            Hi, I’m <span className="purple">Krishna Tyagi</span> and I currently
-            live in <span className="purple">Gurgaon, India</span>.
-            <br />
-            I'm a Backend Engineer with production experience building reliable,
-            scalable Java and Spring Boot systems for multi-tenant SaaS, HRMS, and
-            distributed platforms. I enjoy designing systems from the ground up,
-            optimizing performance, and turning complex business workflows into clean,
-            maintainable backend services.
+            I’m <span className="purple">Krishna Tyagi</span>, a backend
+            engineer in <span className="purple">Gurugram, India</span>,
+            specializing in Java, Spring Boot, multi-tenant SaaS, and
+            distributed systems.
             <br />
             <br />
-            Key highlights:
+            <b>Vegazva Engineering Private Limited · Gurugram</b>
             <br />
-            <b className="purple">• Architected and scaled multi-tenant HRMS and SaaS platforms</b>
-            <br />
-            <b className="purple">• Built OpenSearch-powered discovery with sub-1s latency</b>
-            <br />
-            <b className="purple">• Implemented event-driven workflows with RabbitMQ and Keycloak RBAC</b>
-            <br />
-            <b className="purple">• Automated database provisioning and schema management with Liquibase</b>
-            <br />
-            <br />
-            I completed my B.Tech in Computer Science (AI Specialization) in
-            <span className="purple"> June 2025</span>. I'm passionate about
-            clean architecture, backend performance, system automation, and
-            API-driven product delivery.
+            Project Lead and Senior Backend Developer (Jul 2026–present);
+            Backend Developer (Dec 2025–Jun 2026). I lead four backend
+            developers on an enterprise B2B commerce platform handling 20,000+
+            daily API requests. I architected a multi-tenant HRMS platform from
+            scratch, including tenant isolation, built real-time MQTT data
+            pipelines, and delivered sub-second OpenSearch discovery across
+            10,000+ records.
             <br />
             <br />
-            Outside of engineering, I enjoy:
+            <b>Innobit Systems Private Limited · Greater Noida</b>
+            <br />
+            Member Technical Staff (Jun 2025–Dec 2025); Member Technical Staff
+            Trainee (Dec 2024–Jun 2025). I built backend services for a
+            multi-tenant SaaS platform supporting 50+ merchants, integrated
+            payment, tax, fraud, and shipping services, and reduced API response
+            times from 20+ seconds to under 2 seconds.
+            <br />
+            <br />
+            I earned a B.Tech in Computer Science (AI Specialization) from ABES
+            Institute of Technology in June 2025. My technical focus includes
+            microservices, event-driven architecture, Kafka, RabbitMQ, MQTT,
+            OpenSearch, MySQL, PostgreSQL, Redis, Keycloak, and AWS.
           </p>
 
-          <ul>
-            <li className="about-activity">
-              <ImPointRight /> Playing Competitive Games
-            </li>
-            <li className="about-activity">
-              <ImPointRight /> Travelling & Exploring New Places
-            </li>
-            <li className="about-activity">
-              <ImPointRight /> Learning New Tech & Building Side Projects
-            </li>
-          </ul>
-
-          <p style={{ color: "rgb(155 126 172)" }}>
-            "Engineering isn't just about writing code — it's about creating impact."
-          </p>
           <footer className="blockquote-footer">
             Krishna Tyagi — krishnatyagi.cs@gmail.com | (+91) 6397279142
           </footer>
