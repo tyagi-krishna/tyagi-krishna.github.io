@@ -28,10 +28,6 @@ function RedirectHandler() {
     if (target) {
       const normalized = target.startsWith("/") ? target : `/${target}`;
       navigate(normalized, { replace: true });
-
-      const url = new URL(window.location.href);
-      url.searchParams.delete("redirect");
-      window.history.replaceState({}, "", `${url.pathname}${url.search}${url.hash}`);
     }
   }, [navigate]);
 
